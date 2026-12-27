@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#14131c" />
+  <title>港派對 Kong Party — 隱私權政策與技術支援</title>
+  <style>
+    :root {
+      --bg: #14131c;
+      --surface: #1d1b28;
+      --surface-hover: #252233;
+      --border: #322e46;
+      --text: #f5f3fa;
+      --text-muted: #b8b3c9;
+      --accent: #f5b942;
+      --accent-ink: #1a1608;
+      --secondary: #7bdcb5;
+      --max-w: 760px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 48px 20px 32px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background-color: rgba(245, 185, 66, 0.14);
+      border: 1px solid rgba(245, 185, 66, 0.45);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(32px, 6vw, 44px);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      margin: 0 auto;
+      max-width: 520px;
+      color: var(--text-muted);
+      font-size: 17px;
+    }
+
+    .subtitle-en {
+      display: block;
+      margin-top: 6px;
+      font-size: 15px;
+      opacity: 0.9;
+    }
+
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 12px;
+    }
+
+    .card-link {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+      background-color: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 24px;
+      transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+      min-height: 170px;
+    }
+
+    .card-link:hover,
+    .card-link:focus-visible {
+      background-color: var(--surface-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .card-link--support:hover,
+    .card-link--support:focus-visible {
+      border-color: var(--secondary);
+    }
+
+    .card-title {
+      font-size: 22px;
+      font-weight: 800;
+      margin: 0 0 4px;
+      color: var(--text);
+    }
+
+    .card-title-en {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 12px;
+    }
+
+    .card-link--support .card-title-en {
+      color: var(--secondary);
+    }
+
+    .card-desc {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .games-strip {
+      margin-top: 32px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background-color: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      text-align: center;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .games-strip strong {
+      color: var(--text);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 22px 20px 30px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover,
+    footer a:focus-visible {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 36px 16px 28px;
+      }
+
+      .nav-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card-link {
+        min-height: 140px;
+        padding: 22px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge">OFFICIAL INFO PAGE · 官方資訊頁</div>
+      <h1>港派對 Kong Party</h1>
+      <p class="subtitle">
+        香港本地多人聚會派對遊戲，一部手機傳住玩。
+        <span class="subtitle-en">A local pass-the-phone multiplayer party game collection built for Hong Kong gatherings.</span>
+      </p>
+    </header>
+
+    <section class="nav-grid" aria-label="主要連結 Main Links">
+      <a class="card-link" href="./privacy.html">
+        <div>
+          <h2 class="card-title">隱私權政策</h2>
+          <p class="card-title-en">Privacy Policy →</p>
+        </div>
+        <p class="card-desc">
+          說明本應用程式點樣處理裝置本機資料、外部連線、裝置權限同 App 內購買。
+        </p>
+      </a>
+
+      <a class="card-link card-link--support" href="./support.html">
+        <div>
+          <h2 class="card-title">技術支援</h2>
+          <p class="card-title-en">Support &amp; FAQ →</p>
+        </div>
+        <p class="card-desc">
+          常見問題解答（免費與付費內容、24 小時通行證、恢復購買、退款與離線遊玩）及聯絡方式。
+        </p>
+      </a>
+    </section>
+
+    <div class="games-strip">
+      內含 6 款派對遊戲：<strong>估估畫畫</strong>・<strong>吹水大王</strong>・<strong>估歌仔</strong>・<strong>大電視</strong>・<strong>誰是臥底</strong>・<strong>智力王</strong>
+    </div>
+  </main>
+
+  <footer>
+    <p>開發者 / Developer：<strong>Attajak Kit</strong></p>
+    <p>聯絡電郵 / Contact：<a href="mailto:gongparty.hk@gmail.com">gongparty.hk@gmail.com</a></p>
+    <p>© 2026 Attajak Kit · 港派對 Kong Party</p>
+  </footer>
+</body>
+</html>
